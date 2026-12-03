@@ -2,7 +2,6 @@
 alsa-utils
 amd-ucode-git
 antigravity
-apache
 aquamarine
 argon2
 aseprite
@@ -45,7 +44,6 @@ git
 github-cli
 grim
 gst-plugin-pipewire
-gtk-doc
 heroic-games-launcher-bin
 hexchat
 hplip
@@ -66,7 +64,6 @@ hyprutils
 hytale-downloader-bin
 hytale-launcher-bin
 imagemagick
-intltool
 iwd
 iwgtk
 jdk-openjdk
@@ -110,7 +107,6 @@ otf-font-awesome
 overskride-bin
 pacman-contrib
 perl-image-exiftool
-php-apache
 pince-bin
 pipewire
 pipewire-alsa
@@ -134,7 +130,6 @@ realtime-privileges
 ripgrep-all
 rocm-opencl-runtime
 rocm-smi-lib
-samba
 sassc
 satty
 scrcpy
@@ -157,7 +152,6 @@ ttf-noto-nerd
 ttf-symbola
 unrar
 unzip
-vala
 vesktop
 vicinae-bin
 visual-studio-code-bin
