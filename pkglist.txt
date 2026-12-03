@@ -16,7 +16,6 @@ calibre-bin
 catppuccin-cursors-mocha
 chaotic-keyring
 chaotic-mirrorlist
-cli11
 clicker-git
 colloid-catppuccin-gtk-theme-git
 colloid-catppuccin-theme-git
@@ -126,7 +125,6 @@ python-pyqt5
 qt5-wayland
 qt6-wayland
 qtscrcpy
-quickshell
 r-quick-share
 r2modman-bin
 realtime-privileges
