@@ -76,6 +76,7 @@ libpulse
 linux
 linux-firmware
 linux-headers
+luciole-git
 lycheeslicer
 man-db
 man-pages
