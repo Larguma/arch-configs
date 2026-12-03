@@ -125,6 +125,7 @@ python-pyqt5
 qt5-wayland
 qt6-wayland
 qtscrcpy
+quickshell
 r-quick-share
 r2modman-bin
 realtime-privileges
