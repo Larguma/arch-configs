@@ -154,7 +154,7 @@ ttf-symbola
 unrar
 unzip
 vesktop
-vicinae-bin
+vicinae
 visual-studio-code-bin
 vivaldi
 waybar-git
