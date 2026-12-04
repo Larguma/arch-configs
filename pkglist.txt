@@ -140,7 +140,6 @@ spotify-launcher
 sshfs
 sshpass
 steam
-swappy
 swaync
 syncthing
 systemd-resolvconf
