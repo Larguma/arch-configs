@@ -34,6 +34,7 @@ ex-vi-compat
 fastfetch
 fish
 fisher
+flameshot
 freedownloadmanager
 gale-bin
 galendae-git
