@@ -42,6 +42,7 @@ gamescope
 ghostmirror
 git
 github-cli
+gradia
 grim
 gst-plugin-pipewire
 heroic-games-launcher-bin
