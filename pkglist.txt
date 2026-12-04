@@ -71,7 +71,6 @@ jdk-openjdk
 jdk21-openjdk
 kitty
 krita
-ksnip
 kvantum
 ladybird-bin
 lib32-mesa-tkg-git
