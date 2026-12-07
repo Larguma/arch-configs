@@ -154,6 +154,7 @@ ttf-noto-nerd
 ttf-symbola
 unrar
 unzip
+uv
 vesktop
 vicinae
 visual-studio-code-bin
