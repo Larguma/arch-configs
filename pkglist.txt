@@ -120,8 +120,14 @@ proton-ge-custom-bin
 protontricks
 pv
 pwvucontrol
+python-babel
+python-build
 python-inputs
+python-installer
+python-pulsectl
+python-pulsectl-asyncio
 python-pycryptodomex
+python-pydantic
 python-pyqt5
 qt5-wayland
 qt6-wayland
