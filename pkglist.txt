@@ -156,6 +156,7 @@ ttf-symbola
 unrar
 unzip
 uv
+ventoy-bin
 vesktop
 vicinae
 visual-studio-code-bin
