@@ -171,7 +171,6 @@ wireguard-tools
 wireless_tools
 wireplumber
 wlogout
-woeusb-ng
 wpa_supplicant
 xarchiver
 xdg-desktop-portal-gtk
