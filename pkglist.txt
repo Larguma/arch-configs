@@ -125,6 +125,8 @@ pwvucontrol
 python-inputs
 python-pycryptodomex
 python-pyqt5
+python-quart
+python-sphinx
 qt5-wayland
 qt6-wayland
 qtscrcpy
@@ -134,6 +136,7 @@ realtime-privileges
 ripgrep-all
 rocm-opencl-runtime
 rocm-smi-lib
+samba
 sassc
 satty
 scrcpy
