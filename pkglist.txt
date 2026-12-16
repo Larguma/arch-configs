@@ -25,7 +25,6 @@ davinci-resolve-studio
 docker
 docker-buildx
 docker-compose
-dotnet-manager
 dotnet-runtime-8.0
 dotnet-sdk-bin
 dotnet-targeting-pack-bin
