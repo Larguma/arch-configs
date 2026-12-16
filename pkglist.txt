@@ -126,6 +126,7 @@ python-inputs
 python-pycryptodomex
 python-pyqt5
 qt5-wayland
+qt6-tools
 qt6-wayland
 qtscrcpy
 r-quick-share
