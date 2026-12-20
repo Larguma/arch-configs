@@ -87,7 +87,6 @@ maven
 mesa-tkg-git
 mesa-utils
 micro
-minigalaxy
 mongodb-compass
 mongosh
 mpv
