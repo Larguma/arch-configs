@@ -186,4 +186,3 @@ xorg-xinit
 yad
 yay
 yt-dlp
-zed
