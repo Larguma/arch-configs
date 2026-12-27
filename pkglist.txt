@@ -43,7 +43,6 @@ gamescope
 ghostmirror
 git
 github-cli
-gradia
 grim
 gst-plugin-pipewire
 heroic-games-launcher-bin
@@ -53,7 +52,6 @@ httpie-desktop-bin
 hyprgraphics
 hyprland
 hyprlang
-hyprlauncher
 hyprlock
 hyprpaper
 hyprpicker
@@ -80,9 +78,6 @@ linux
 linux-firmware
 linux-headers
 lycheeslicer
-man-db
-man-pages
-mangohud
 maven
 mesa-tkg-git
 mesa-utils
