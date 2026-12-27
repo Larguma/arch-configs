@@ -157,7 +157,6 @@ ttf-symbola
 umu-launcher
 unrar
 unzip
-uv
 ventoy-bin
 vesktop
 vicinae
