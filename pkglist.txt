@@ -84,8 +84,8 @@ mesa-utils
 micro
 mongodb-compass
 mongosh
-mono
 mpv
+nbtexplorer-bin
 ncdu
 nemo
 nemo-fileroller
