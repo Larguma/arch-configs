@@ -84,6 +84,7 @@ mesa-utils
 micro
 mongodb-compass
 mongosh
+mono
 mpv
 ncdu
 nemo
