@@ -119,6 +119,7 @@ pulsemeeter
 pv
 pwvucontrol
 python-inputs
+python-nbt
 python-pycryptodomex
 python-pyqt5
 qt5-wayland
