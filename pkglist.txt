@@ -43,6 +43,7 @@ gamescope
 ghostmirror
 git
 github-cli
+godot
 grim
 gst-plugin-pipewire
 heroic-games-launcher-bin
